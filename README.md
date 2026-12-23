@@ -1,2 +1,3 @@
-# tp-03
-Projet HTML/CSS — M104 · CMC Guelmim
+# TP-03
+
+Projet HTML/CSS synchronisé depuis **QuickLab2.0 (M104 · CMC Guelmim — OFPPT)**.
