@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercice 11</title>
+  <style>
+    * {
+      font-family: Arial, sans-serif;
+    }
+
+    input[type="password"] {
+      background-color: #fdecea;
+    }
+
+    a[target="_blank"] {
+      color: purple;
+      font-weight: bold;
+    }
+
+    .menu li {
+      color: green;
+    }
+
+    .menu > li {
+      color: #0b6fbf;
+    }
+
+    h3 ~ p {
+      color: #c67b00;
+    }
+
+    h3 + p {
+      background-color: yellow;
+    }
+
+    .menu > li:first-child {
+      font-weight: bold;
+    }
+
+    .menu > li:last-child {
+      font-style: italic;
+    }
+
+    button:hover {
+      background-color: #0b6fbf;
+      color: white;
+    }
+
+    input:focus {
+      border: 3px solid green;
+    }
+  </style>
+</head>
+<body>
+  <ul class="menu">
+    <li>Modules
+      <ul>
+        <li>M104</li>
+      </ul>
+    </li>
+    <li>Stagiaires</li>
+    <li>Contact</li>
+  </ul>
+  <h3>Actualités</h3>
+  <p>Premier paragraphe</p>
+  <p>Deuxième paragraphe</p>
+  <a href="https://www.ofppt.ma" target="_blank">Site OFPPT</a>
+  <br><br>
+  <input type="text" placeholder="Nom">
+  <input type="password" placeholder="Mot de passe">
+  <button>Envoyer</button>
+</body>
+</html>

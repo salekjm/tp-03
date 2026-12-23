@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercice 8</title>
+  <style>
+    p {
+      width: 380px;
+      padding: 8px;
+      font-size: 20px;
+      border: 2px solid #0070c0;
+    }
+
+    #p1 {
+      direction: ltr;
+    }
+
+    #p2 {
+      direction: rtl;
+    }
+
+    #p3 {
+      direction: rtl;
+      background-color: #fff8e6;
+    }
+
+    #p4 {
+      direction: rtl;
+      unicode-bidi: bidi-override;
+      background-color: #fdecea;
+    }
+  </style>
+</head>
+<body>
+  <p id="p1">Bonjour, comment ça va ?</p>
+  <p id="p2">مرحبا كيف الحال</p>
+  <p id="p3">Bonjour, comment ça va ?</p>
+  <p id="p4">Bonjour, comment ça va ?</p>
+</body>
+</html>
